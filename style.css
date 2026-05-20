@@ -1,0 +1,47 @@
+*{
+ font-family: "Roboto", sans-serif;
+  padding-left: 50px;
+}
+body{
+    background-image: url(checkpoint-first\media);
+    background-color: #cccccc;
+
+}
+
+.wrapper h1{
+    color: rgb(76, 133, 207);
+}
+
+.bars {
+    display: flex;
+    gap: 30px;
+    
+ }
+
+.bars{
+   display: inline;
+}
+
+.background{
+    border: 1px solid;
+    border-spacing: 8px;
+
+}
+table, th, td {
+    /* whole table */
+background-color: aqua ;
+border: 1px solid black;
+ border-bottom: 1px solid #ddd; /* Only horizontal dividers */
+padding: 30px;
+margin-left: 30px;
+}
+ th, td {
+    /* rows and columns */
+ padding: 8px;
+ }
+ .input {
+  padding: 10px;
+  border: 2px solid rgb(19, 18, 18);
+  border-radius: 8px;
+}
+ 
