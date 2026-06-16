@@ -7,7 +7,7 @@
     <title>Victor's Portfolio</title>
 
     <!-- CSS -->
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="style.css">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,12 +18,29 @@
 <body>
 
     <!-- Navigation -->
-    <nav class="navbar">
-        <a href="index.html">Home</a>
-        <a href="about me.html">About</a>
-        <a href="work.html">Work</a>
-        <a href="resume.html">Resume</a>
-        <a href="contact.html">Contact</a>
+    <nav>
+        <ul>
+       <li>
+         <a href="index.html">Home</a>
+          <span class="tooltip">Go to homepage</span>
+        </li>
+        <li>
+            <a href="about-me.html">About</a>
+         <span class="tooltip">Learn about us</span>
+        </li>
+        <li> 
+            <a href="work.html">Work</a>
+        <span class="tooltip">About work</span>
+        </li>
+         <li>
+            <a href="resume.html">Resume</a>
+        <span class="tooltip">Resume</span>
+        </li>
+         <li>
+            <a href="contact.html">Contact</a>
+         <span class="tooltip">Get in touch</span>
+        </li>
+        </ul>
     </nav>
 
     <!-- Hero Section -->
@@ -36,13 +53,16 @@
 
     <!-- Profile Image -->
     <section class="profile-section">
-        <img src="Screenshot 2026-04-15 121138.png" alt="A picture of Victor" class="profile-image">
+        <img src="media/profile.jpg" alt="A picture of Victor" class="profile-image">
     </section>
 
     <!-- Audio -->
+    
+     <p>Music artist on the side</p>
+     <p>My latest track.</p>
     <section class="audio-section">
         <audio controls>
-            <source src="song.mp3" type="audio/mpeg">
+            <source src="media\song.mp3" type="audio/mpeg">
             Your browser does not support audio.
         </audio>
     </section>
